@@ -51,6 +51,26 @@
             box-shadow: 0 0 20px yellow;
         }
 
+        /* Delete button */
+        .delete-btn {
+            margin-top: 10px;
+            width: 100%;
+            background: linear-gradient(135deg, #ff4b2b, #ff416c);
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .delete-btn:hover {
+            background: linear-gradient(135deg, #d62424, #ff0037);
+            box-shadow: 0 0 15px #ff0037;
+            transform: scale(1.07);
+        }
+
     </style>
 
 </head>
@@ -82,6 +102,12 @@
                     <li><%= t %></li>
                     <% } %>
                 </ul>
+
+                <!-- Delete button -->
+                <form action="deletejob" method="get">
+                    <input type="hidden" name="postId" value="<%= job.getPostId() %>">
+                    <button type="submit" class="delete-btn">Delete</button>
+                </form>
 
             </div>
         </div>

@@ -2,6 +2,7 @@ package com.telusuko.JobApp;
 
 import java.util.List;
 
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -43,5 +44,12 @@ public class JobController {
 	   List<JobPost> jobs=service.getAllJobs();
 	   m.addAttribute("jobPosts", jobs);
 	   return "viewalljobs";
+   }
+   @GetMapping("deletejob")
+   public String viewJobs(int postId)
+   {
+	   service.deleteJob(postId);
+	   return "redirect:/viewalljobs";
+	  
    }
 }

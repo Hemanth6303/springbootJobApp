@@ -78,7 +78,7 @@
 
 <div class="success-card">
 
-    <h2 class="success-title">Job Posted Successfully! 🎉</h2>
+    <h2 class="success-title">Job Posted Successfully!</h2>
 
     <h3><%= myJobPost.getPostProfile() %></h3>
 
